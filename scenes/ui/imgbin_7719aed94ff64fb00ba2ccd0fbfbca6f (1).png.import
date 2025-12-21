@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://bgoqs57krqwls"
 path.s3tc="res://.godot/imported/imgbin_7719aed94ff64fb00ba2ccd0fbfbca6f (1).png-71fd1ace93b8ff0fc675fc275c7f189c.s3tc.ctex"
+path.etc2="res://.godot/imported/imgbin_7719aed94ff64fb00ba2ccd0fbfbca6f (1).png-71fd1ace93b8ff0fc675fc275c7f189c.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://scenes/ui/imgbin_7719aed94ff64fb00ba2ccd0fbfbca6f (1).png"
-dest_files=["res://.godot/imported/imgbin_7719aed94ff64fb00ba2ccd0fbfbca6f (1).png-71fd1ace93b8ff0fc675fc275c7f189c.s3tc.ctex"]
+dest_files=["res://.godot/imported/imgbin_7719aed94ff64fb00ba2ccd0fbfbca6f (1).png-71fd1ace93b8ff0fc675fc275c7f189c.s3tc.ctex", "res://.godot/imported/imgbin_7719aed94ff64fb00ba2ccd0fbfbca6f (1).png-71fd1ace93b8ff0fc675fc275c7f189c.etc2.ctex"]
 
 [params]
 

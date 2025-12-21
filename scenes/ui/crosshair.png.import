@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://cn7xk5to3c3p0"
 path.s3tc="res://.godot/imported/crosshair.png-88e6f9a658e8f8ce773ec3c191525323.s3tc.ctex"
+path.etc2="res://.godot/imported/crosshair.png-88e6f9a658e8f8ce773ec3c191525323.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://scenes/ui/crosshair.png"
-dest_files=["res://.godot/imported/crosshair.png-88e6f9a658e8f8ce773ec3c191525323.s3tc.ctex"]
+dest_files=["res://.godot/imported/crosshair.png-88e6f9a658e8f8ce773ec3c191525323.s3tc.ctex", "res://.godot/imported/crosshair.png-88e6f9a658e8f8ce773ec3c191525323.etc2.ctex"]
 
 [params]
 
